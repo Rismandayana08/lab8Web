@@ -48,7 +48,8 @@ if (!$conn) {
 $sql = "SELECT * FROM data_barang";
 $result = mysqli_query($conn, $sql);
 ?>
-
+```
+```html
 <!DOCTYPE html>
 <html>
 <head>
@@ -147,7 +148,8 @@ if (isset($_POST['submit'])) {
     header('location: index.php');
 }
 ?>
-
+```
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -312,7 +314,8 @@ $sql = "SELECT * FROM data_barang WHERE id_barang='$id'";
 $result = mysqli_query($conn, $sql);
 $data = mysqli_fetch_array($result);
 ?>
-
+```
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -479,7 +482,8 @@ if (isset($_GET['id'])) {
     header('location: index.php');
 }
 ?>
-
+```
+```html
 <!DOCTYPE html>
 <html lang="id">
 <head>
