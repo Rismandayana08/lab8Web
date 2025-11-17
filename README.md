@@ -11,7 +11,7 @@ CREATE TABLE data_barang ( id_barang int(10) auto_increment Primary Key, kategor
 
 ## Membuat LocalHOst 
 ## koneksi.php 
-```
+```php
 <?php
 $host = "localhost";
 $user = "root";
@@ -31,7 +31,7 @@ echo "Koneksi berhasil";
 <img width="2880" height="1800" alt="Screenshot 2025-11-17 105022" src="https://github.com/user-attachments/assets/54199f62-42a4-435e-8b53-409521f38bb2" />
 
 ## index.php
-```
+```php
 <?php
 // Tampilkan error
 error_reporting(E_ALL);
@@ -119,7 +119,7 @@ $result = mysqli_query($conn, $sql);
 <img width="2880" height="1800" alt="Screenshot 2025-11-17 105745" src="https://github.com/user-attachments/assets/8181a62c-0877-4ec5-834a-6e45f4141a61" />
 
 ## tambah.php
-```
+```php
 <?php
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
@@ -272,7 +272,7 @@ if (isset($_POST['submit'])) {
 <img width="2880" height="1800" alt="Screenshot 2025-11-17 110529" src="https://github.com/user-attachments/assets/4b06b5ae-5134-455d-8840-0ce96993947f" />
 
 ## ubah.php
-```
+```php
 <?php
 error_reporting(E_ALL);
 ini_set('display_errors', 1);
@@ -457,7 +457,7 @@ $data = mysqli_fetch_array($result);
 <img width="2880" height="1800" alt="Screenshot 2025-11-17 111113" src="https://github.com/user-attachments/assets/44116c81-75bf-464e-b96b-160463e88d6e" />
 
 ## hapus.php
-```
+```php
 <?php
 include_once 'koneksi.php';
 
